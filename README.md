@@ -4,6 +4,10 @@ Where a small business signs up, sees its money, gives some of it back and tries
 
 ![The page of a café: what is on its way to its bank, its payments, payouts and refunds](docs/pictures/money.png)
 
+![A business opens the pages of web, and its agent asks assistant, which only reads. Both ask the apps payments, refunds and payouts for the numbers, and merchant-app itself keeps only who a business is. When a customer pays, the browser calls payments directly, so no card comes to merchant-app.](docs/drawings/merchant-app.png)
+
+*Its source is [merchant-app.drawio](docs/drawings/merchant-app.drawio), and [this is how to change it](https://pavedroads.github.io/company-handbook/do/change-a-drawing/).*
+
 The company is invented, and so is every business in it. No real money moves here.
 
 ## For whom
