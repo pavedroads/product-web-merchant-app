@@ -10,4 +10,5 @@
 - A page loads nothing, from us or from anybody else. A picture is a drawing in `src/pages/pictures.ts`, and the style lies in `src/pages/style.css`.
 - Look at a page before you say that it is done: on a phone and a desktop, light and dark, with the keyboard only, and with a neighbour that does not answer.
 - No new package without a good reason in the pull request. Versions are exact.
+- The drawings of the README lie in `docs/drawings/`. A change that makes one wrong mends its source and its picture too: [how](https://pavedroads.github.io/company-handbook/do/change-a-drawing/).
 - Write short sentences and plain words. Say app, component, alarm.
